@@ -11,7 +11,7 @@ This has many advantages, including:
   * Clients can upload arbitrarily large files (though you retain control!)
 
 ### Basic File Uploading
-When a client wishes to begin an upload, have them choose a file.  It is desirable to know the file's name and content-type from the start.  After a file is chosen, submit a POST 
+Arc's S3 Storage adapter can generate an html upload form:
 
 ```elixir
 form = Arc.Storage.S3.html_upload_form() #=> %{action: String.t, meta: Map.t, fields: Map.t}
