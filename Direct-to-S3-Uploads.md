@@ -21,7 +21,7 @@ To do so, you must whitelist POST operations to your bucket:
 
 ![image](https://cloud.githubusercontent.com/assets/2391584/20017877/bd8c1912-a282-11e6-92d6-3d9591a7ecae.png)
 
-This will allow the client's browser to submit files, and act upon successful file uploads without any full-page submissions and/or redirections.
+This will allow the client's browser to submit files, and subsequently act upon successful file uploads without any full-page submissions and/or redirections.
 
 ### Basic File Uploading
 Arc's S3 Storage adapter must generate the form fields for uploading to S3:
