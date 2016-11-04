@@ -1,6 +1,6 @@
 # Direct to S3 Uploads
 
-Certain cloud storage platforms, such as Amazon S3, allow for clients to upload files directly to the cloud storage, rather than proxying through your application layer.
+Certain cloud storage platforms, such as Amazon S3, allow for clients to upload files directly to their servers, rather than proxying through your application layer.
 
 ![image](https://cloud.githubusercontent.com/assets/2391584/19984538/1eb1ef30-a1cc-11e6-99d2-7245341e4b3d.png)
 
