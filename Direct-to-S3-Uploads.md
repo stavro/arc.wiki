@@ -1,9 +1,8 @@
 # Direct to S3 Uploads
 
-For many use cases, it is unnecessary to proxy file uploads through the application layer.  Certain cloud storage platforms, such as Amazon S3, allow for browsers to upload files directly to S3 to take the load off and bandwidth off of your application layer.
+Certain cloud storage platforms, such as Amazon S3, allow for clients to upload files directly to the cloud storage, rather than proxying through your application layer.
 
 ![image](https://cloud.githubusercontent.com/assets/2391584/19984538/1eb1ef30-a1cc-11e6-99d2-7245341e4b3d.png)
-
 
 This has many advantages, including:
   * Bandwidth and load taken away from your application layer.
